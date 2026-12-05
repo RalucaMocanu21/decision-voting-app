@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>
+        Proposal Suggestions | Decision Voting
+    </title>
+
+    <meta
+        name="description"
+        content="Submit and review proposal suggestions within your team."
+    >
+
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+    >
+
+    <link
+        rel="stylesheet"
+        href="css/style.css"
+    >
+
+</head>
+
+
+<body class="suggestions-page">
+
+
+    <main class="suggestions-shell">
+
+
+        
+
+        <header class="suggestions-navbar">
+
+
+            <div class="suggestions-brand">
+
+                <div class="suggestions-brand-icon">
+                    💡
+                </div>
+
+
+                <div class="suggestions-brand-text">
+
+                    <strong>
+                        Decision Voting
+                    </strong>
+
+                    <span>
+                        Team Suggestions
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <a
+                href="dashboard.html"
+                class="suggestions-back-button"
+            >
+                <span>
+                    ←
+                </span>
+
+                Back to Dashboard
+            </a>
+
+
+        </header>
+
+
+       
+
+        <section class="suggestions-hero">
+
+
+            <div class="suggestions-hero-content">
+
+                <span class="suggestions-kicker">
+                    TEAM IDEAS
+                </span>
+
+
+                <h1>
+                    Turn ideas into
+                    <span>
+                        team decisions.
+                    </span>
+                </h1>
+
+
+                <p id="suggestionsSubtitle">
+                    Submit and manage ideas that can later become
+                    collaborative voting proposals.
+                </p>
+
+            </div>
+
+
+            <div
+                class="suggestions-hero-icon"
+                aria-hidden="true"
+            >
+                💡
+            </div>
+
+
+        </section>
+
+
+
+        <section
+            id="memberSuggestionSection"
+            class="suggestion-workspace-card suggestion-form-card"
+            style="display: none;"
+        >
+
+
+            <div class="suggestion-card-heading">
+
+
+                <div>
+
+                    <span class="suggestions-kicker">
+                        NEW SUGGESTION
+                    </span>
+
+                    <h2>
+                        Share an idea with your team
+                    </h2>
+
+                    <p>
+                        Describe a proposal you believe should be considered
+                        for a future team vote.
+                    </p>
+
+                </div>
+
+
+                <div class="suggestion-heading-icon">
+                    +
+                </div>
+
+
+            </div>
+
+
+
+            <div class="suggestion-field">
+
+                <label
+                    for="suggestionTitle"
+                    class="form-label"
+                >
+                    Suggestion Title
+                </label>
+
+
+                <div class="suggestion-input-wrapper">
+
+                    <span class="suggestion-input-icon">
+                        ✦
+                    </span>
+
+                    <input
+                        type="text"
+                        class="form-control suggestion-input"
+                        id="suggestionTitle"
+                        placeholder="Example: Introduce flexible working hours"
+                    >
+
+                </div>
+
+            </div>
+
+
+
+            <div class="suggestion-field">
+
+                <label
+                    for="suggestionMessage"
+                    class="form-label"
+                >
+                    Description
+                </label>
+
+
+                <textarea
+                    class="form-control suggestion-textarea"
+                    id="suggestionMessage"
+                    rows="6"
+                    placeholder="Explain your idea, why it matters and why you think it should be submitted for a team vote."
+                ></textarea>
+
+            </div>
+
+
+           
+
+            <div class="suggestion-info-box">
+
+                <div class="suggestion-info-icon">
+                    💬
+                </div>
+
+
+                <div>
+
+                    <strong>
+                        Keep your suggestion clear and actionable
+                    </strong>
+
+                    <span>
+                        Team leaders and managers can review your idea
+                        and convert it into an official proposal.
+                    </span>
+
+                </div>
+
+            </div>
+
+
+           
+
+            <button
+                class="btn btn-primary suggestion-submit-button"
+                onclick="submitSuggestion()"
+            >
+                Send Suggestion
+            </button>
+
+
+          
+
+            <div
+                id="suggestionMessageResult"
+                class="suggestion-message"
+            ></div>
+
+
+        </section>
+
+
+
+        <section class="suggestion-workspace-card">
+
+
+            <div class="suggestion-list-header">
+
+
+                <div>
+
+                    <span class="suggestions-kicker">
+                        TEAM INPUT
+                    </span>
+
+                    <h2 id="suggestionsListTitle">
+                        Suggestions
+                    </h2>
+
+                    <p>
+                        Review ideas submitted by members of your team.
+                    </p>
+
+                </div>
+
+
+                <button
+                    type="button"
+                    class="suggestions-refresh-button"
+                    onclick="loadSuggestions()"
+                >
+                    <span>
+                        ↻
+                    </span>
+
+                    Refresh
+                </button>
+
+
+            </div>
+
+
+            <div
+                id="suggestionsContainer"
+                class="suggestions-container"
+            >
+
+                <div class="suggestions-loading">
+
+                    <div class="suggestions-loading-icon">
+                        ◌
+                    </div>
+
+                    <span>
+                        Loading suggestions...
+                    </span>
+
+                </div>
+
+            </div>
+
+
+        </section>
+
+
+
+        <footer class="suggestions-footer">
+
+            <strong>
+                Decision Voting
+            </strong>
+
+            <span>
+                •
+            </span>
+
+            <span>
+                Collaborative Team Ideas
+            </span>
+
+        </footer>
+
+
+    </main>
+
+
+    <script src="js/suggestions.js?v=3"></script>
+
+
+</body>
+
+</html>

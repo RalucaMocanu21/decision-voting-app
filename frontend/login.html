@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>
+        Sign In | Decision Voting
+    </title>
+
+    <meta
+        name="description"
+        content="Sign in to the Decision Voting collaborative decision platform."
+    >
+
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+    >
+
+    <link
+        rel="stylesheet"
+        href="css/style.css"
+    >
+
+</head>
+
+
+<body class="auth-page">
+
+
+    <main class="auth-shell">
+
+
+
+        <section class="auth-visual-panel">
+
+
+            <div class="auth-visual-content">
+
+
+                <div class="auth-brand">
+
+                    <div class="auth-brand-icon">
+                        🗳️
+                    </div>
+
+
+                    <div class="auth-brand-text">
+
+                        <strong>
+                            Decision Voting
+                        </strong>
+
+                        <span>
+                            Collaborative Decision Platform
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="auth-visual-copy">
+
+                    <span class="auth-kicker">
+                        TEAM DECISIONS
+                    </span>
+
+
+                    <h1>
+                        Make every decision
+                        <span>
+                            count.
+                        </span>
+                    </h1>
+
+
+                    <p>
+                        Securely participate in team voting,
+                        manage collaborative proposals and
+                        follow decision outcomes from one workspace.
+                    </p>
+
+                </div>
+
+
+
+                <div class="auth-preview-card">
+
+                    <div class="auth-preview-icon">
+                        ✓
+                    </div>
+
+                    <div>
+
+                        <strong>
+                            Secure participation
+                        </strong>
+
+                        <span>
+                            Authenticated access, team-based permissions
+                            and protected voting workflows.
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+
+            <div
+                class="auth-decoration"
+                aria-hidden="true"
+            >
+
+                <span class="auth-orb auth-orb-one"></span>
+
+                <span class="auth-orb auth-orb-two"></span>
+
+                <span class="auth-orb auth-orb-three"></span>
+
+            </div>
+
+
+        </section>
+
+
+        <section class="auth-form-panel">
+
+
+            <div class="auth-form-container">
+
+
+
+                <div class="auth-mobile-brand">
+
+                    <div class="auth-brand-icon">
+                        🗳️
+                    </div>
+
+                    <div class="auth-brand-text">
+
+                        <strong>
+                            Decision Voting
+                        </strong>
+
+                        <span>
+                            Collaborative Decision Platform
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="auth-form-heading">
+
+                    <span class="auth-kicker">
+                        WELCOME BACK
+                    </span>
+
+                    <h2>
+                        Sign in to your workspace
+                    </h2>
+
+                    <p>
+                        Access your team proposals, voting activities
+                        and decision history.
+                    </p>
+
+                </div>
+
+
+
+                <form
+                    id="loginForm"
+                    class="auth-form"
+                >
+
+
+                    <div class="auth-field">
+
+                        <label
+                            for="email"
+                            class="form-label"
+                        >
+                            Email Address
+                        </label>
+
+
+                        <div class="auth-input-wrapper">
+
+                            <span class="auth-input-icon">
+                                ✉
+                            </span>
+
+                            <input
+                                type="email"
+                                class="form-control auth-input"
+                                id="email"
+                                placeholder="name@example.com"
+                                autocomplete="email"
+                                required
+                            >
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="auth-field">
+
+                        <label
+                            for="password"
+                            class="form-label"
+                        >
+                            Password
+                        </label>
+
+
+                        <div class="auth-input-wrapper">
+
+                            <span class="auth-input-icon">
+                                🔒
+                            </span>
+
+                            <input
+                                type="password"
+                                class="form-control auth-input"
+                                id="password"
+                                placeholder="Enter your password"
+                                autocomplete="current-password"
+                                required
+                            >
+
+                        </div>
+
+                    </div>
+
+
+                    <button
+                        type="submit"
+                        class="btn btn-primary auth-submit-button"
+                    >
+                        Sign In
+                    </button>
+
+
+                </form>
+
+
+
+                <div class="auth-divider">
+
+                    <span>
+                        OR
+                    </span>
+
+                </div>
+
+
+                <div class="auth-secondary-actions">
+
+
+                    <p>
+                        First time here?
+                    </p>
+
+
+                    <a
+                        href="register.html"
+                        class="auth-outline-button"
+                    >
+                        Activate Member Account
+                    </a>
+
+
+                    <button
+                        type="button"
+                        class="auth-link-button"
+                        onclick="showResetPassword()"
+                    >
+                        Forgot your password?
+                    </button>
+
+
+                </div>
+
+
+
+                <div
+                    id="resetPasswordSection"
+                    class="auth-reset-card"
+                    style="display: none;"
+                >
+
+
+                    <div class="auth-reset-header">
+
+                        <div>
+
+                            <span class="auth-kicker">
+                                ACCOUNT RECOVERY
+                            </span>
+
+                            <h3>
+                                Reset your password
+                            </h3>
+
+                            <p>
+                                Request a secure temporary token
+                                associated with your account.
+                            </p>
+
+                        </div>
+
+
+                        <button
+                            type="button"
+                            class="auth-reset-close"
+                            onclick="showResetPassword()"
+                            aria-label="Close password reset"
+                        >
+                            ×
+                        </button>
+
+                    </div>
+
+
+
+                    <div>
+
+                        <label
+                            for="resetEmail"
+                            class="form-label"
+                        >
+                            Account Email
+                        </label>
+
+
+                        <div class="auth-input-wrapper">
+
+                            <span class="auth-input-icon">
+                                ✉
+                            </span>
+
+                            <input
+                                type="email"
+                                class="form-control auth-input"
+                                id="resetEmail"
+                                placeholder="name@example.com"
+                                autocomplete="email"
+                            >
+
+                        </div>
+
+
+                        <button
+                            type="button"
+                            class="auth-outline-button auth-reset-request"
+                            onclick="requestPasswordReset()"
+                        >
+                            Request Reset Token
+                        </button>
+
+                    </div>
+
+
+
+                    <div
+                        id="resetConfirmationSection"
+                        class="auth-reset-confirmation"
+                        style="display: none;"
+                    >
+
+
+                        <div class="auth-reset-separator"></div>
+
+
+                        <div class="auth-security-note">
+
+                            <div class="auth-security-note-icon">
+                                🔐
+                            </div>
+
+                            <p>
+                                For local testing, copy the temporary
+                                token displayed in the backend terminal.
+                            </p>
+
+                        </div>
+
+
+                        <div class="auth-field">
+
+                            <label
+                                for="resetToken"
+                                class="form-label"
+                            >
+                                Reset Token
+                            </label>
+
+
+                            <div class="auth-input-wrapper">
+
+                                <span class="auth-input-icon">
+                                    #
+                                </span>
+
+                                <input
+                                    type="text"
+                                    class="form-control auth-input"
+                                    id="resetToken"
+                                    placeholder="Paste temporary token"
+                                    autocomplete="off"
+                                >
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="auth-field">
+
+                            <label
+                                for="newPassword"
+                                class="form-label"
+                            >
+                                New Password
+                            </label>
+
+
+                            <div class="auth-input-wrapper">
+
+                                <span class="auth-input-icon">
+                                    🔒
+                                </span>
+
+                                <input
+                                    type="password"
+                                    class="form-control auth-input"
+                                    id="newPassword"
+                                    placeholder="Enter a new password"
+                                    autocomplete="new-password"
+                                >
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="auth-password-hint">
+                            Minimum 8 characters, including one uppercase
+                            letter and one number.
+                        </div>
+
+
+                        <button
+                            type="button"
+                            class="btn btn-primary auth-submit-button"
+                            onclick="confirmPasswordReset()"
+                        >
+                            Update Password
+                        </button>
+
+
+                    </div>
+
+
+                </div>
+
+
+                <div
+                    id="message"
+                    class="auth-message"
+                ></div>
+
+
+                <div class="auth-footer">
+
+                    <span>
+                        Decision Voting
+                    </span>
+
+                    <span>
+                        •
+                    </span>
+
+                    <span>
+                        Secure Collaborative Decisions
+                    </span>
+
+                </div>
+
+
+            </div>
+
+
+        </section>
+
+
+    </main>
+
+
+    <script src="js/auth.js?v=22"></script>
+
+</body>
+
+</html>
